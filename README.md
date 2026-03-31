@@ -1,7 +1,7 @@
 # rest_mediatekdocuments
 
 API REST PHP pour l'application MediaTekDocuments.
-Le dépôt d'origine est disponible ici : [lien vers le dépôt d'origine]
+Le dépôt d'origine est disponible ici : (https://github.com/CNED-SLAM/MediaTekDocuments)
 
 ## Fonctionnalités ajoutées
 
